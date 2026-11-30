@@ -17,13 +17,13 @@
 package org.sonar.java.se.utils;
 
 import com.google.common.io.Files;
+import com.sonarsource.scanner.engine.sensor.test.fixtures.TestInputFileBuilder;
 import java.io.File;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
 import org.sonar.api.batch.fs.InputFile;
-import org.sonar.api.batch.fs.internal.TestInputFileBuilder;
 import org.sonar.java.model.JParser;
 import org.sonar.plugins.java.api.tree.CompilationUnitTree;
 
