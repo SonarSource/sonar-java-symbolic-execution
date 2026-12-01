@@ -141,12 +141,6 @@
         <scope>test</scope>
       </dependency>
       <dependency>
-        <groupId>org.sonarsource.sonarqube</groupId>
-        <artifactId>sonar-testing-harness</artifactId>
-        <version>${sonar.version}</version>
-        <scope>test</scope>
-      </dependency>
-      <dependency>
         <groupId>org.sonarsource.analyzer-commons</groupId>
         <artifactId>sonar-analyzer-commons</artifactId>
         <version>${analyzer.commons.version}</version>
@@ -198,23 +192,6 @@
         <artifactId>jsr305</artifactId>
         <version>3.0.2</version>
       </dependency>
-      <dependency>
-        <groupId>org.sonarsource.sslr</groupId>
-        <artifactId>sslr-testing-harness</artifactId>
-        <version>${sslr.version}</version>
-        <scope>test</scope>
-        <exclusions>
-          <exclusion>
-            <groupId>org.easytesting</groupId>
-            <artifactId>fest-assert</artifactId>
-          </exclusion>
-          <!-- junit 4.12 depends on more recent hamcrest -->
-          <exclusion>
-            <artifactId>hamcrest-all</artifactId>
-            <groupId>org.hamcrest</groupId>
-          </exclusion>
-        </exclusions>
-      </dependency>
 
       <dependency>
         <groupId>org.junit</groupId>
@@ -255,20 +232,9 @@
         <scope>test</scope>
       </dependency>
       <dependency>
-        <groupId>org.apache.maven</groupId>
-        <artifactId>maven-project</artifactId>
-        <version>2.2.1</version>
-        <scope>test</scope>
-      </dependency>
-      <dependency>
         <groupId>org.apache.commons</groupId>
         <artifactId>commons-lang3</artifactId>
         <version>3.21.0</version>
-      </dependency>
-      <dependency>
-        <groupId>org.springframework</groupId>
-        <artifactId>spring-expression</artifactId>
-        <version>6.2.19</version>
       </dependency>
       <dependency>
         <groupId>commons-io</groupId>
@@ -280,12 +246,6 @@
         <artifactId>gson</artifactId>
         <version>2.14.0</version>
         <scope>compile</scope>
-      </dependency>
-      <!-- staxmate is used by java-surefire -->
-      <dependency>
-        <groupId>com.fasterxml.staxmate</groupId>
-        <artifactId>staxmate</artifactId>
-        <version>2.4.2</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
